@@ -124,9 +124,11 @@ export class TSSelectMenu extends TSElement {
 		>
 			<ts-icon icon="${this.showSelectedOnly ? checkboxIcon : checkboxOn}" size="large" type="disabled-checked">
 			</ts-icon>
-			${this.showSelectedOnly
-				? this.translations.show_all
-				: `${this.translations.view_selection} (${this.currentSelection.length})`}
+			${
+				this.showSelectedOnly
+					? this.translations.show_all
+					: `${this.translations.view_selection} (${this.currentSelection.length})`
+			}
 		</div>`;
 	}
 
@@ -187,11 +189,12 @@ export class TSSelectMenu extends TSElement {
 	render() {
 		const displayedItems = this.displayedItems;
 		return html`<div id="listContainer">
-			${this.loading
-				? html`<div class="loading-container">
-						<ts-spinner data-visible data-message="${this.translations.loading}" data-size="medium"></ts-spinner>
-					</div>`
-				: html`
+			${
+				this.loading
+					? html`<div class="loading-container">
+							<ts-spinner data-visible data-message="${this.translations.loading}" data-size="medium"></ts-spinner>
+						</div>`
+					: html`
 				<ul>
 					${
 						displayedItems.length > 0
@@ -217,7 +220,8 @@ export class TSSelectMenu extends TSElement {
 			</div>
 			<div class="footer-container">
 				${this.showSelectedButton} ${this.selectButton}
-			</div>`}
+			</div>`
+			}
 		</div>`;
 	}
 }

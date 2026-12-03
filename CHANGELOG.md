@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.41.1](https://github.com/Tradeshift/elements/compare/v0.41.1-beta.0...v0.41.1) (2026-12-03)
+
+### Bug Fixes
+
+- upgrade Node to v24 (PLTE-317) ([8ce77e4](https://github.com/Tradeshift/elements/commit/8ce77e41a5ac5a6aa89826a5119396e7d4c84b0a))
+
 ## [0.41.1-beta.0](https://github.com/Tradeshift/elements/compare/v0.40.2...v0.41.1-beta.0) (2026-10-28)
 
 ### Bug Fixes

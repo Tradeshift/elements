@@ -280,23 +280,30 @@ export class TSDatePicker extends TSElement {
 						/>
 					</ts-input>
 				</ts-text-field>
-				${this.opened
-					? html`
-							<ts-overlay id="overlay" autoWidth dir="${this.direction}" @overlay-close=${this.onOverlayCloseListener}>
-								<ts-date-picker-overlay
-									.translations="${this.translations}"
-									.firstDay="${this.firstDay}"
-									.pageDate="${new Date(this.pageDate)}"
-									.selectedDate="${this.selectedDate}"
-									?required="${this.required}"
-									?disabled="${this.disabled}"
-									.disabledDateCheck="${(dateObj, timestamp) => this.disabledDateCheck(dateObj, timestamp)}"
-									.dir="${this.direction}"
-									@selected-date-change=${this.onSelectedDateChange}
-								></ts-date-picker-overlay>
-							</ts-overlay>
-						`
-					: ''}
+				${
+					this.opened
+						? html`
+								<ts-overlay
+									id="overlay"
+									autoWidth
+									dir="${this.direction}"
+									@overlay-close=${this.onOverlayCloseListener}
+								>
+									<ts-date-picker-overlay
+										.translations="${this.translations}"
+										.firstDay="${this.firstDay}"
+										.pageDate="${new Date(this.pageDate)}"
+										.selectedDate="${this.selectedDate}"
+										?required="${this.required}"
+										?disabled="${this.disabled}"
+										.disabledDateCheck="${(dateObj, timestamp) => this.disabledDateCheck(dateObj, timestamp)}"
+										.dir="${this.direction}"
+										@selected-date-change=${this.onSelectedDateChange}
+									></ts-date-picker-overlay>
+								</ts-overlay>
+							`
+						: ''
+				}
 			</div>
 		`;
 	}

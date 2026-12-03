@@ -79,17 +79,19 @@ export class TSListItem extends TSElement {
 					text="${this.title}"
 					no-tooltip
 				></ts-typography>
-				${this.subtitle
-					? html`
-							<ts-typography
-								variant="subtitle"
-								type="${this.colorType}"
-								text="${this.subtitle}"
-								?no-wrap="${this.noWrap}"
-								no-tooltip
-							></ts-typography>
-						`
-					: null}
+				${
+					this.subtitle
+						? html`
+								<ts-typography
+									variant="subtitle"
+									type="${this.colorType}"
+									text="${this.subtitle}"
+									?no-wrap="${this.noWrap}"
+									no-tooltip
+								></ts-typography>
+							`
+						: null
+				}
 			</div>
 		`;
 	}
@@ -101,9 +103,11 @@ export class TSListItem extends TSElement {
 	render() {
 		return html`
 			<li ?selected="${this.selected}" dir="${this.direction}">
-				${this.selectable
-					? html` <button ?disabled="${this.disabled}" class="content-wrapper">${this.content}</button> `
-					: html` <div class="content-wrapper">${this.content}</div> `}
+				${
+					this.selectable
+						? html` <button ?disabled="${this.disabled}" class="content-wrapper">${this.content}</button> `
+						: html` <div class="content-wrapper">${this.content}</div> `
+				}
 			</li>
 		`;
 	}
