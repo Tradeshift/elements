@@ -142,32 +142,33 @@ export class TSTextField extends TSElement {
 						icon-start="${this.iconStart}"
 						icon-end="${this.iconEnd}"
 					>
-						${this.multiline
-							? html`
-									<textarea
-										id=${this.id}
-										placeholder=${this.placeholder}
-										?disabled=${this.disabled}
-										?readonly=${this.readonly}
-										rows="3"
-										@input=${this.onInput}
-										@change=${this.onChange}
-									>
-${this.value}</textarea
-									>
-								`
-							: html`
-									<input
-										id=${this.id}
-										.value=${this.value}
-										placeholder=${this.placeholder}
-										type=${this.type}
-										?disabled=${this.disabled}
-										?readonly=${this.readonly}
-										@input=${this.onInput}
-										@change=${this.onChange}
-									/>
-								`}
+						${
+							this.multiline
+								? html`
+										<textarea
+											id=${this.id}
+											placeholder=${this.placeholder}
+											?disabled=${this.disabled}
+											?readonly=${this.readonly}
+											rows="3"
+											@input=${this.onInput}
+											@change=${this.onChange}
+										>
+${this.value}</textarea>
+									`
+								: html`
+										<input
+											id=${this.id}
+											.value=${this.value}
+											placeholder=${this.placeholder}
+											type=${this.type}
+											?disabled=${this.disabled}
+											?readonly=${this.readonly}
+											@input=${this.onInput}
+											@change=${this.onChange}
+										/>
+									`
+						}
 					</ts-input>
 				</slot>
 				${this.helpText}

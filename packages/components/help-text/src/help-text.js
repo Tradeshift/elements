@@ -56,15 +56,17 @@ export class TSHelpText extends TSElement {
 
 		return html`
 			<dl ?data-rtl="${rtl}" data-size="${this.size}">
-				${this.title
-					? html`
-							<dt>
-								${this.icon}
-								<!-- You can use this slot to provide custom html as title -->
-								<slot name="title">${this.title}</slot>
-							</dt>
-						`
-					: ''}
+				${
+					this.title
+						? html`
+								<dt>
+									${this.icon}
+									<!-- You can use this slot to provide custom html as title -->
+									<slot name="title">${this.title}</slot>
+								</dt>
+							`
+						: ''
+				}
 				<!-- Customize message items -->
 				<slot name="messages">
 					${this.messages.map(

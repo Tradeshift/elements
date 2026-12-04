@@ -46,9 +46,11 @@ export const WithNoteAndFooter = () => {
 			?hide-header="${hideHeader}"
 			?no-padding="${noPadding}"
 		>
-			${showNote
-				? html` <ts-note dir="${dir}" slot="note"> Some important note about this information. </ts-note> `
-				: ''}
+			${
+				showNote
+					? html` <ts-note dir="${dir}" slot="note"> Some important note about this information. </ts-note> `
+					: ''
+			}
 			<div slot="main">${cardsArray.map(c => c)}</div>
 			${showFooter ? footer : ''}
 		</ts-modal>

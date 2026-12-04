@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.41.1](https://github.com/Tradeshift/elements/compare/v0.41.1-beta.0...v0.41.1) (2026-12-03)
+
+**Note:** Version bump only for package @tradeshift/elements.label
+
 ## [0.41.1-beta.0](https://github.com/Tradeshift/elements/compare/v0.40.2...v0.41.1-beta.0) (2026-10-28)
 
 **Note:** Version bump only for package @tradeshift/elements.label

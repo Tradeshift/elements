@@ -325,24 +325,26 @@ export class TSSelect extends TSElement {
 					></ts-icon>
 				</div>
 				${this.helpText}
-				${this.opened
-					? html`<ts-overlay id="overlay" @overlay-close=${this.onOverlayCloseListener}>
-							<ts-select-menu
-								.items="${this.items}"
-								.filteredItems="${this.filteredItems}"
-								.dir="${this.dir}"
-								?disabled="${this.disabled}"
-								?multiselect="${this.multiselect}"
-								?no-apply-button="${this.noApplyButton}"
-								.filterValue="${this.filterValue}"
-								.selected="${[...this.selected]}"
-								.translations="${this.translations}"
-								.loading="${this.loading}"
-								.caseSensitive="${this.caseSensitive}"
-								@select-menu-changed=${this.onChangeListener}
-							></ts-select-menu>
-						</ts-overlay>`
-					: ''}
+				${
+					this.opened
+						? html`<ts-overlay id="overlay" @overlay-close=${this.onOverlayCloseListener}>
+								<ts-select-menu
+									.items="${this.items}"
+									.filteredItems="${this.filteredItems}"
+									.dir="${this.dir}"
+									?disabled="${this.disabled}"
+									?multiselect="${this.multiselect}"
+									?no-apply-button="${this.noApplyButton}"
+									.filterValue="${this.filterValue}"
+									.selected="${[...this.selected]}"
+									.translations="${this.translations}"
+									.loading="${this.loading}"
+									.caseSensitive="${this.caseSensitive}"
+									@select-menu-changed=${this.onChangeListener}
+								></ts-select-menu>
+							</ts-overlay>`
+						: ''
+				}
 			</div>
 		`;
 	}

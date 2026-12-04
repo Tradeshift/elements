@@ -52,12 +52,14 @@ export class TSCheckbox extends TSElement {
 					?disabled="${this.disabled || this.readonly}"
 				/>
 				<div class="checkbox"></div>
-				${this.label
-					? this.label
-					: html`
-							<!-- To customized checkbox label (links, ...). Remember you need to remove 'data-label' attribute. -->
-							<slot></slot>
-						`}
+				${
+					this.label
+						? this.label
+						: html`
+								<!-- To customized checkbox label (links, ...). Remember you need to remove 'data-label' attribute. -->
+								<slot></slot>
+							`
+				}
 			</div>
 		`;
 	}
