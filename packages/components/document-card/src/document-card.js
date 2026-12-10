@@ -1,4 +1,4 @@
-import { TSElement, unsafeCSS, html, customElementDefineHelper } from '@tradeshift/elements';
+import { TSElement, unsafeCSS, html, unsafeHTML, customElementDefineHelper } from '@tradeshift/elements';
 import css from './document-card.css';
 import fileIcon from './assets/document.svg';
 import marketplaceIcon from './assets/marketplace.svg';
@@ -43,7 +43,7 @@ export class TSDocumentCard extends TSElement {
 
 	get icon() {
 		const icon = icons[this.type] || icons[IconsEnum.DEFAULT];
-		return html` <span class="card-icon"> ${html([icon])} </span> `;
+		return html` <span class="card-icon"> ${unsafeHTML(icon)} </span> `;
 	}
 
 	get selectedClass() {

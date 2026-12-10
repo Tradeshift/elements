@@ -9,3 +9,4 @@ export declare class TSElement extends LitElement {
 import { LitElement } from 'lit-element';
 export { constants, helpers, CloseOnEscBehavior } from './utils/index';
 export { css, unsafeCSS, html } from 'lit-element';
+export { unsafeHTML } from 'lit-html/directives/unsafe-html.js';

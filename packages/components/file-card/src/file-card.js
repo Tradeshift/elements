@@ -1,4 +1,4 @@
-import { customElementDefineHelper, html, TSElement, unsafeCSS } from '@tradeshift/elements';
+import { customElementDefineHelper, html, TSElement, unsafeCSS, unsafeHTML } from '@tradeshift/elements';
 import '@tradeshift/elements.typography';
 import '@tradeshift/elements.card';
 import '@tradeshift/elements.progress-bar';
@@ -64,7 +64,7 @@ export class TSFileCard extends TSElement {
 	}
 
 	get fileIcon() {
-		return html` <span class="${classNames.FILE_ICON_WRAPPER}"> ${html([fileIcon])} </span> `;
+		return html` <span class="${classNames.FILE_ICON_WRAPPER}"> ${unsafeHTML(fileIcon)} </span> `;
 	}
 
 	get progressBar() {

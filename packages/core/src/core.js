@@ -57,3 +57,4 @@ export function validateSlottedNodes(componentName, slottedNodes, validNodes) {
 
 // To help with treeshaking, only exports in use are listed
 export { css, unsafeCSS, html } from 'lit-element';
+export { unsafeHTML } from 'lit-html/directives/unsafe-html.js';
