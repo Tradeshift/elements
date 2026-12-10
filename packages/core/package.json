@@ -14,7 +14,8 @@
     "src/*"
   ],
   "dependencies": {
-    "lit-element": "^4.2.2"
+    "lit-element": "^4.2.2",
+    "lit-html": "^3.3.0"
   },
   "src": "src/core.js"
 }
