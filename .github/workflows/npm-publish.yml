@@ -45,7 +45,7 @@ jobs:
       - name: ⎔ Setup node
         uses: actions/setup-node@v7
         with:
-          node-version: 24.23.0
+          node-version: 24.24.0
           registry-url: 'https://npm.pkg.github.com'
           scope: '@tradeshift'
           cache: npm
